@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -march=native -DNDEBUG -flto CMakeFiles/example_bot.dir/examples/example_bot.cpp.o -o example_bot  liborderbook_core.a -lpthread 

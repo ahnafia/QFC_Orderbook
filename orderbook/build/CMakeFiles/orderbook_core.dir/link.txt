@@ -1,0 +1,2 @@
+/usr/bin/ar qc liborderbook_core.a CMakeFiles/orderbook_core.dir/src/orderbook.cpp.o
+/usr/bin/ranlib liborderbook_core.a

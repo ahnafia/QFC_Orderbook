@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -march=native -DNDEBUG -flto CMakeFiles/orderbook_tests.dir/tests/test_orderbook.cpp.o -o orderbook_tests  liborderbook_core.a -lpthread 

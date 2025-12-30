@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -march=native -DNDEBUG -flto CMakeFiles/market_maker_bot.dir/examples/market_maker.cpp.o -o market_maker_bot  liborderbook_core.a -lpthread 

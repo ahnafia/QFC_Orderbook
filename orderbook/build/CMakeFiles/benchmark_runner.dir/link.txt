@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -march=native -DNDEBUG -flto CMakeFiles/benchmark_runner.dir/examples/benchmark_runner.cpp.o -o benchmark_runner  liborderbook_core.a -lpthread 

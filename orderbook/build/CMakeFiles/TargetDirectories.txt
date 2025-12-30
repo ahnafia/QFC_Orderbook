@@ -1,0 +1,13 @@
+/home/claude/orderbook/build/CMakeFiles/orderbook_core.dir
+/home/claude/orderbook/build/CMakeFiles/trading_server.dir
+/home/claude/orderbook/build/CMakeFiles/benchmark_runner.dir
+/home/claude/orderbook/build/CMakeFiles/example_bot.dir
+/home/claude/orderbook/build/CMakeFiles/market_maker_bot.dir
+/home/claude/orderbook/build/CMakeFiles/orderbook_tests.dir
+/home/claude/orderbook/build/CMakeFiles/test.dir
+/home/claude/orderbook/build/CMakeFiles/edit_cache.dir
+/home/claude/orderbook/build/CMakeFiles/rebuild_cache.dir
+/home/claude/orderbook/build/CMakeFiles/list_install_components.dir
+/home/claude/orderbook/build/CMakeFiles/install.dir
+/home/claude/orderbook/build/CMakeFiles/install/local.dir
+/home/claude/orderbook/build/CMakeFiles/install/strip.dir
